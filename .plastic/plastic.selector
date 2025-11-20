@@ -1,0 +1,3 @@
+repository "ClimbUp/ClimbUp@9072313166395@cloud"
+  path "/"
+    smartbranch "/main/SplitScreen"

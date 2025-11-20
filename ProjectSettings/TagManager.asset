@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - HoldPoint
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Player
+  - Ground
+  - Wall
+  - Hold
+  - Rope
+  - BackgroundPlayer1
+  - BackgroundPlayer2
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: FarBackground5
+    uniqueID: 576253747
+    locked: 0
+  - name: FarBackground4
+    uniqueID: 2088210067
+    locked: 0
+  - name: FarBackground3
+    uniqueID: 3388409561
+    locked: 0
+  - name: FarBackground2
+    uniqueID: 3341819945
+    locked: 0
+  - name: FarBackground1
+    uniqueID: 17321563
+    locked: 0
+  - name: Background
+    uniqueID: 377526981
+    locked: 0
+  - name: Level
+    uniqueID: 3616414961
+    locked: 0
+  - name: Foreground
+    uniqueID: 1832729729
+    locked: 0
+  - name: Rope
+    uniqueID: 2538774097
+    locked: 0
+  m_RenderingLayers:
+  - Default
